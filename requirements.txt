@@ -1,0 +1,9 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+torch>=2.2.0
+torchvision>=0.17.0
+Pillow>=10.0.0
+pydantic>=2.0.0
+requests>=2.31.0
+# CLIP (OpenAI) — install separately:
+#   pip install git+https://github.com/openai/CLIP.git
